@@ -1,0 +1,48 @@
+"","Condition","Channel","total_sleep_per_indv"
+"1","K33","Monitor5_ch1",1055
+"2","K33","Monitor5_ch10",985.5
+"3","K33","Monitor5_ch11",1112.5
+"4","K33","Monitor5_ch12",1029
+"5","K33","Monitor5_ch13",957
+"6","K33","Monitor5_ch14",951
+"7","K33","Monitor5_ch15",1035.5
+"8","K33","Monitor5_ch16",990.5
+"9","K33","Monitor5_ch2",1055.5
+"10","K33","Monitor5_ch3",1043
+"11","K33","Monitor5_ch4",996.5
+"12","K33","Monitor5_ch5",875.5
+"13","K33","Monitor5_ch6",1093.5
+"14","K33","Monitor5_ch7",1056
+"15","K33","Monitor5_ch8",1057
+"16","5x K33","Monitor6_ch1",900
+"17","5x K33","Monitor6_ch10",1210
+"18","5x K33","Monitor6_ch13",1134.5
+"19","5x K33","Monitor6_ch14",1228.5
+"20","5x K33","Monitor6_ch15",997
+"21","5x K33","Monitor6_ch16",1266
+"22","5x K33","Monitor6_ch2",1237.5
+"23","5x K33","Monitor6_ch3",1092.5
+"24","Nf1P1","Monitor1_ch1",378.5
+"25","Nf1P1","Monitor1_ch10",207.5
+"26","Nf1P1","Monitor1_ch11",1121
+"27","Nf1P1","Monitor1_ch12",445.5
+"28","Nf1P1","Monitor1_ch13",337
+"29","Nf1P1","Monitor1_ch14",361
+"30","Nf1P1","Monitor1_ch15",156
+"31","Nf1P1","Monitor1_ch16",324.5
+"32","Nf1P1","Monitor1_ch2",1109
+"33","Nf1P1","Monitor1_ch3",435
+"34","Nf1P1","Monitor1_ch4",477.5
+"35","Nf1P1","Monitor1_ch5",569
+"36","Nf1P1","Monitor1_ch6",236.5
+"37","Nf1P1","Monitor1_ch7",215.5
+"38","Nf1P1","Monitor1_ch8",217
+"39","Nf1P1","Monitor1_ch9",257.5
+"40","5x Nf1P1","Monitor2_ch11",666.5
+"41","5x Nf1P1","Monitor2_ch12",422.5
+"42","5x Nf1P1","Monitor2_ch13",638
+"43","5x Nf1P1","Monitor2_ch14",323.5
+"44","5x Nf1P1","Monitor2_ch15",244
+"45","5x Nf1P1","Monitor2_ch16",364
+"46","5x Nf1P1","Monitor2_ch2",1041
+"47","5x Nf1P1","Monitor2_ch7",867

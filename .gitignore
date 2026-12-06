@@ -1,0 +1,15 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+*.csv
+*.tsv
+*.xlsx
+*.mat
+*.loom
+*.rds
+*.docx
+*.pdf
+*.pzfx
+*.zip

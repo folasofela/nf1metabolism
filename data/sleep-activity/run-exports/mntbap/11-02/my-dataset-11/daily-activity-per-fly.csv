@@ -1,0 +1,93 @@
+"","Condition","variable","Light_cycle","mean_value"
+"1","K33","Monitor26_ch1","LD",936.75
+"2","K33","Monitor26_ch2","LD",1393.75
+"3","K33","Monitor26_ch3","LD",542.25
+"4","K33","Monitor26_ch4","LD",997.25
+"5","K33","Monitor26_ch5","LD",526.25
+"6","K33","Monitor26_ch6","LD",774.25
+"7","K33","Monitor26_ch7","LD",1036.75
+"8","K33","Monitor26_ch8","LD",605.75
+"9","K33","Monitor26_ch9","LD",606.25
+"10","K33","Monitor26_ch10","LD",962
+"11","K33","Monitor26_ch11","LD",888.5
+"12","K33","Monitor26_ch12","LD",763.75
+"13","K33","Monitor26_ch14","LD",1130
+"14","K33","Monitor26_ch15","LD",595.75
+"15","K33","Monitor26_ch16","LD",869.5
+"16","K33 +mntbap","Monitor26_ch17","LD",842.75
+"17","K33 +mntbap","Monitor26_ch18","LD",1159.5
+"18","K33 +mntbap","Monitor26_ch20","LD",840.25
+"19","K33 +mntbap","Monitor26_ch21","LD",546
+"20","K33 +mntbap","Monitor26_ch22","LD",620.25
+"21","K33 +mntbap","Monitor26_ch23","LD",1551.25
+"22","K33 +mntbap","Monitor26_ch24","LD",864.5
+"23","K33 +mntbap","Monitor26_ch25","LD",843
+"24","K33 +mntbap","Monitor26_ch26","LD",650.25
+"25","K33 +mntbap","Monitor26_ch27","LD",1009.25
+"26","K33 +mntbap","Monitor26_ch28","LD",522
+"27","K33 +mntbap","Monitor26_ch29","LD",742.5
+"28","K33 +mntbap","Monitor26_ch30","LD",600
+"29","K33 +mntbap","Monitor26_ch31","LD",965
+"30","K33 +mntbap","Monitor26_ch32","LD",651.25
+"31","K33 +mntbap","Monitor28_ch1","LD",1095.25
+"32","K33 +mntbap","Monitor28_ch2","LD",952
+"33","K33 +mntbap","Monitor28_ch3","LD",1059
+"34","K33 +mntbap","Monitor28_ch4","LD",1035
+"35","K33 +mntbap","Monitor28_ch5","LD",1738.75
+"36","K33 +mntbap","Monitor28_ch6","LD",1012
+"37","K33 +mntbap","Monitor28_ch7","LD",1150.75
+"38","K33 +mntbap","Monitor28_ch8","LD",1022
+"39","K33 +mntbap","Monitor28_ch9","LD",754
+"40","K33 +mntbap","Monitor28_ch10","LD",1223.25
+"41","K33 +mntbap","Monitor28_ch11","LD",1594.5
+"42","K33 +mntbap","Monitor28_ch12","LD",1229.5
+"43","K33 +mntbap","Monitor28_ch13","LD",1052.75
+"44","K33 +mntbap","Monitor28_ch14","LD",1533
+"45","K33 +mntbap","Monitor28_ch15","LD",1367
+"46","K33 +mntbap","Monitor28_ch16","LD",1632.75
+"47","Nf1P1","Monitor27_ch1","LD",1153.25
+"48","Nf1P1","Monitor27_ch3","LD",2142
+"49","Nf1P1","Monitor27_ch5","LD",3204.25
+"50","Nf1P1","Monitor27_ch6","LD",2373.5
+"51","Nf1P1","Monitor27_ch7","LD",1920.25
+"52","Nf1P1","Monitor27_ch8","LD",899.75
+"53","Nf1P1","Monitor27_ch9","LD",1676.5
+"54","Nf1P1","Monitor27_ch10","LD",2140.5
+"55","Nf1P1","Monitor27_ch11","LD",1252.5
+"56","Nf1P1","Monitor27_ch12","LD",1506.5
+"57","Nf1P1","Monitor27_ch13","LD",1666.5
+"58","Nf1P1","Monitor27_ch14","LD",1437.5
+"59","Nf1P1","Monitor27_ch15","LD",1220.25
+"60","Nf1P1","Monitor27_ch16","LD",1437.5
+"61","Nf1P1 +mntbap","Monitor27_ch17","LD",2672.25
+"62","Nf1P1 +mntbap","Monitor27_ch18","LD",2194.5
+"63","Nf1P1 +mntbap","Monitor27_ch19","LD",1175.5
+"64","Nf1P1 +mntbap","Monitor27_ch20","LD",1539.5
+"65","Nf1P1 +mntbap","Monitor27_ch21","LD",1927
+"66","Nf1P1 +mntbap","Monitor27_ch22","LD",1624.5
+"67","Nf1P1 +mntbap","Monitor27_ch23","LD",2278.75
+"68","Nf1P1 +mntbap","Monitor27_ch24","LD",1965.25
+"69","Nf1P1 +mntbap","Monitor27_ch25","LD",1686
+"70","Nf1P1 +mntbap","Monitor27_ch26","LD",2658.5
+"71","Nf1P1 +mntbap","Monitor27_ch27","LD",1386.5
+"72","Nf1P1 +mntbap","Monitor27_ch28","LD",1771.25
+"73","Nf1P1 +mntbap","Monitor27_ch29","LD",1128.75
+"74","Nf1P1 +mntbap","Monitor27_ch30","LD",1712
+"75","Nf1P1 +mntbap","Monitor27_ch31","LD",1335.25
+"76","Nf1P1 +mntbap","Monitor27_ch32","LD",1978
+"77","Nf1P1 +mntbap","Monitor28_ch17","LD",1337.5
+"78","Nf1P1 +mntbap","Monitor28_ch18","LD",855.5
+"79","Nf1P1 +mntbap","Monitor28_ch19","LD",1886.75
+"80","Nf1P1 +mntbap","Monitor28_ch20","LD",2023.75
+"81","Nf1P1 +mntbap","Monitor28_ch21","LD",1207.5
+"82","Nf1P1 +mntbap","Monitor28_ch22","LD",1668.5
+"83","Nf1P1 +mntbap","Monitor28_ch23","LD",2334.75
+"84","Nf1P1 +mntbap","Monitor28_ch24","LD",1211.75
+"85","Nf1P1 +mntbap","Monitor28_ch25","LD",1249.5
+"86","Nf1P1 +mntbap","Monitor28_ch26","LD",2293.75
+"87","Nf1P1 +mntbap","Monitor28_ch27","LD",688.25
+"88","Nf1P1 +mntbap","Monitor28_ch28","LD",3018.75
+"89","Nf1P1 +mntbap","Monitor28_ch29","LD",1529.25
+"90","Nf1P1 +mntbap","Monitor28_ch30","LD",2062.75
+"91","Nf1P1 +mntbap","Monitor28_ch31","LD",1781.25
+"92","Nf1P1 +mntbap","Monitor28_ch32","LD",2578

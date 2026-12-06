@@ -1,0 +1,125 @@
+group_column,group,subcolumn,source_row,row_label,x,value,excluded
+1,Control,1,1,,,854.75,0
+1,Control,1,2,,,750.75,0
+1,Control,1,3,,,865.25,0
+1,Control,1,4,,,962.75,0
+1,Control,1,5,,,833.25,0
+1,Control,1,6,,,1055.25,0
+1,Control,1,7,,,951.5,0
+1,Control,1,8,,,689.75,0
+1,Control,1,9,,,1105.5,0
+1,Control,1,10,,,784.75,0
+1,Control,1,11,,,1016.25,0
+1,Control,1,12,,,975.5,0
+1,Control,1,13,,,842,0
+1,Control,1,14,,,976.75,0
+1,Control,1,15,,,964.75,0
+1,Control,1,16,,,813.5,0
+1,Control,1,17,,,1048.5,0
+1,Control,1,18,,,944,0
+1,Control,1,19,,,979,0
+1,Control,1,20,,,1014.5,0
+1,Control,1,21,,,1173.25,0
+1,Control,1,22,,,1029.75,0
+1,Control,1,23,,,977,0
+1,Control,1,24,,,1049.5,0
+1,Control,1,25,,,1007.75,0
+1,Control,1,26,,,1068.25,0
+1,Control,1,27,,,1060.25,0
+1,Control,1,28,,,1029,0
+1,Control,1,29,,,1132.25,0
+1,Control,1,30,,,830.5,0
+1,Control,1,31,,,1017.25,0
+2,Control + MnTBAP,1,1,,,902.25,0
+2,Control + MnTBAP,1,2,,,697.75,0
+2,Control + MnTBAP,1,3,,,949.5,0
+2,Control + MnTBAP,1,4,,,962,0
+2,Control + MnTBAP,1,5,,,1067.75,0
+2,Control + MnTBAP,1,6,,,669.25,0
+2,Control + MnTBAP,1,7,,,859,0
+2,Control + MnTBAP,1,8,,,839.25,0
+2,Control + MnTBAP,1,9,,,928,0
+2,Control + MnTBAP,1,10,,,875.75,0
+2,Control + MnTBAP,1,11,,,1056.75,0
+2,Control + MnTBAP,1,12,,,886.25,0
+2,Control + MnTBAP,1,13,,,1045.25,0
+2,Control + MnTBAP,1,14,,,823.25,0
+2,Control + MnTBAP,1,15,,,991.5,0
+2,Control + MnTBAP,1,16,,,972.25,0
+2,Control + MnTBAP,1,17,,,846.5,0
+2,Control + MnTBAP,1,18,,,785,0
+2,Control + MnTBAP,1,19,,,758,0
+2,Control + MnTBAP,1,20,,,991.25,0
+2,Control + MnTBAP,1,21,,,787.5,0
+2,Control + MnTBAP,1,22,,,895.5,0
+2,Control + MnTBAP,1,23,,,668,0
+2,Control + MnTBAP,1,24,,,879.25,0
+2,Control + MnTBAP,1,25,,,934.5,0
+2,Control + MnTBAP,1,26,,,874.5,0
+2,Control + MnTBAP,1,27,,,684.25,0
+2,Control + MnTBAP,1,28,,,850,0
+2,Control + MnTBAP,1,29,,,950,0
+2,Control + MnTBAP,1,30,,,901.25,0
+2,Control + MnTBAP,1,31,,,962,0
+3,Nf1P1,1,1,,,744,0
+3,Nf1P1,1,2,,,826.25,0
+3,Nf1P1,1,3,,,868.25,0
+3,Nf1P1,1,4,,,736,0
+3,Nf1P1,1,5,,,849.5,0
+3,Nf1P1,1,6,,,831.25,0
+3,Nf1P1,1,7,,,878.25,0
+3,Nf1P1,1,8,,,849.25,0
+3,Nf1P1,1,9,,,648.75,0
+3,Nf1P1,1,10,,,424.5,0
+3,Nf1P1,1,11,,,581,0
+3,Nf1P1,1,12,,,465,0
+3,Nf1P1,1,13,,,1081.5,0
+3,Nf1P1,1,14,,,843,0
+3,Nf1P1,1,15,,,599.75,0
+3,Nf1P1,1,16,,,857,0
+3,Nf1P1,1,17,,,538.75,0
+3,Nf1P1,1,18,,,900,0
+3,Nf1P1,1,19,,,943.5,0
+3,Nf1P1,1,20,,,728.5,0
+3,Nf1P1,1,21,,,643,0
+3,Nf1P1,1,22,,,818.75,0
+3,Nf1P1,1,23,,,759,0
+3,Nf1P1,1,24,,,597.75,0
+3,Nf1P1,1,25,,,616.5,0
+3,Nf1P1,1,26,,,851,0
+3,Nf1P1,1,27,,,726.25,0
+3,Nf1P1,1,28,,,628.75,0
+3,Nf1P1,1,29,,,547.5,0
+3,Nf1P1,1,30,,,748.75,0
+4,Nf1P1+ MnTBAP,1,1,,,499.5,0
+4,Nf1P1+ MnTBAP,1,2,,,649,0
+4,Nf1P1+ MnTBAP,1,3,,,909.5,0
+4,Nf1P1+ MnTBAP,1,4,,,761.25,0
+4,Nf1P1+ MnTBAP,1,5,,,628.75,0
+4,Nf1P1+ MnTBAP,1,6,,,777.75,0
+4,Nf1P1+ MnTBAP,1,7,,,658.25,0
+4,Nf1P1+ MnTBAP,1,8,,,686.25,0
+4,Nf1P1+ MnTBAP,1,9,,,633.5,0
+4,Nf1P1+ MnTBAP,1,10,,,553,0
+4,Nf1P1+ MnTBAP,1,11,,,727.75,0
+4,Nf1P1+ MnTBAP,1,12,,,699.75,0
+4,Nf1P1+ MnTBAP,1,13,,,965.25,0
+4,Nf1P1+ MnTBAP,1,14,,,882.75,0
+4,Nf1P1+ MnTBAP,1,15,,,828,0
+4,Nf1P1+ MnTBAP,1,16,,,737.25,0
+4,Nf1P1+ MnTBAP,1,17,,,769.25,0
+4,Nf1P1+ MnTBAP,1,18,,,1076.5,0
+4,Nf1P1+ MnTBAP,1,19,,,619.75,0
+4,Nf1P1+ MnTBAP,1,20,,,687.75,0
+4,Nf1P1+ MnTBAP,1,21,,,729.5,0
+4,Nf1P1+ MnTBAP,1,22,,,542,0
+4,Nf1P1+ MnTBAP,1,23,,,484.25,0
+4,Nf1P1+ MnTBAP,1,24,,,843,0
+4,Nf1P1+ MnTBAP,1,25,,,885.25,0
+4,Nf1P1+ MnTBAP,1,26,,,691.75,0
+4,Nf1P1+ MnTBAP,1,27,,,1143.75,0
+4,Nf1P1+ MnTBAP,1,28,,,649,0
+4,Nf1P1+ MnTBAP,1,29,,,786.25,0
+4,Nf1P1+ MnTBAP,1,30,,,712.75,0
+4,Nf1P1+ MnTBAP,1,31,,,847.5,0
+4,Nf1P1+ MnTBAP,1,32,,,585.5,0

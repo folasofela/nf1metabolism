@@ -1,0 +1,10 @@
+group_column,group,subcolumn,source_row,row_label,x,value,excluded
+1,Control,1,1,,,1,0
+1,Control,2,1,,,1.157,0
+1,Control,3,1,,,0.864,0
+2,Nf1P1,1,1,,,1.434,0
+2,Nf1P1,2,1,,,2.094,0
+2,Nf1P1,3,1,,,0.982,0
+3,Nf1P2,1,1,,,2.074,0
+3,Nf1P2,2,1,,,2.465,0
+3,Nf1P2,3,1,,,1.745,0

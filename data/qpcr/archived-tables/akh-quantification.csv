@@ -1,0 +1,17 @@
+group_column,group,subcolumn,source_row,row_label,x,value,excluded
+1,myo31df>+,1,1,,,1,0
+1,myo31df>+,1,2,,,1,0
+2,myo31df>Nf1 rnai-GD,1,1,,,0.84401114,0
+2,myo31df>Nf1 rnai-GD,1,2,,,0.687,0
+3,c179>+,1,1,,,1,0
+3,c179>+,1,2,,,1,0
+4,c179> Nf1 rnai-GD,1,1,,,1.15355375,0
+4,c179> Nf1 rnai-GD,1,2,,,1.91284246,0
+5,mef>+,1,1,,,1,0
+5,mef>+,1,2,,,1,0
+6,mef> Nf1 rnai-GD,1,1,,,1.31150562,0
+6,mef> Nf1 rnai-GD,1,2,,,1.55380067,0
+7,nsyb>+,1,1,,,1,0
+7,nsyb>+,1,2,,,1,0
+8,nsyb> Nf1 rnai-GD,1,1,,,1.4714909,0
+8,nsyb> Nf1 rnai-GD,1,2,,,1.29017445,0

@@ -1,0 +1,5 @@
+group_column,group,subcolumn,source_row,row_label,x,value,excluded
+1,myo>rnai,1,1,,,1,0
+1,myo>rnai,1,2,,,1,0
+2,myo>+,1,1,,,0.72159091,0
+2,myo>+,1,2,,,1.22189128,0

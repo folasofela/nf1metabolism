@@ -1,0 +1,5 @@
+group_column,group,subcolumn,source_row,row_label,x,value,excluded
+1,nsyb>+,1,1,,,1,0
+1,nsyb>+,1,2,,,1,0
+2,nsyb>rnai,1,1,,,0.16066317,0
+2,nsyb>rnai,1,2,,,0.45911124,0
